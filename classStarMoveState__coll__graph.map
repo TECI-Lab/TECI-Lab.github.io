@@ -1,0 +1,5 @@
+<map id="StarMoveState" name="StarMoveState">
+<area shape="rect" id="Node000001" title="Animator state behaviour on a star&#39;s flight (Star.controller). Tweens the active star from &quot;StartPoin..." alt="" coords="35,79,153,104"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,183,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,44,97,79,91,79,91,44"/>
+</map>

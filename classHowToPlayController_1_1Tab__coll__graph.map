@@ -1,0 +1,13 @@
+<map id="HowToPlayController.Tab" name="HowToPlayController.Tab">
+<area shape="rect" id="Node000001" title="One entry in the left menu." alt="" coords="5,344,188,369"/>
+<area shape="rect" id="Node000002" href="$classGuideButton.html" title="A how&#45;to&#45;play button or icon that swaps between an &quot;on&quot; and &quot;off&quot; sprite: the chapter headings in the..." alt="" coords="117,80,220,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="144,116,121,140,103,169,91,218,89,268,92,312,97,343,92,344,87,313,83,268,86,217,98,167,117,136,140,112"/>
+<area shape="rect" id="Node000005" href="$classGuideChapter.html" title="One chapter of a how&#45;to&#45;play section: the heading in the bottom row and the pages it shows on the tab..." alt="" coords="113,168,224,193"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="171,119,171,167,166,167,166,119"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="153,5,277,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="203,44,178,81,174,78,198,41"/>
+<area shape="rect" id="Node000004" href="$classGuideSection.html" title="One how&#45;to&#45;play section (Headset, User or Gameplay): a list of chapters, each with a heading and its ..." alt="" coords="115,256,223,281"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="229,43,243,81,254,131,255,184,249,209,238,233,224,248,207,258,205,254,221,244,233,231,244,208,249,183,249,131,238,83,224,44"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="152,294,109,345,105,342,148,290"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="171,207,171,255,166,255,166,207"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="SessionView" name="SessionView">
+<area shape="rect" id="Node000001" title="One session&#39;s summary (SessionView prefab), used on progress and history: date, start time,..." alt="" coords="70,229,174,255"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,129,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="69,44,71,88,78,137,97,188,117,228,113,230,92,190,73,138,65,88,64,44"/>
+<area shape="rect" id="Node000004" href="$classProgressCircle.html" title="One game&#39;s gauge inside a SessionView: two jars (tokens toward the next full jar, and the number of f..." alt="" coords="87,103,202,128"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="88,40,137,101,133,104,83,43"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="155,5,204,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="218,35,234,53,253,95,261,132,255,168,233,207,222,219,207,229,175,239,174,234,205,224,218,215,229,204,250,166,255,132,248,96,229,56,214,39"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="173,45,169,56,151,104,146,102,163,54,168,43"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="133,141,126,162,122,198,123,229,118,229,117,198,121,161,128,140"/>
+</map>

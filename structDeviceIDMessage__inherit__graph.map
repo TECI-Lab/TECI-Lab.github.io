@@ -1,0 +1,5 @@
+<map id="DeviceIDMessage" name="DeviceIDMessage">
+<area shape="rect" id="Node000001" title="Mirror message, MindFull &#45;&gt; MindView, sent once when MindView connects: MindFull&#39;s device ID...." alt="" coords="5,79,144,104"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="7,5,142,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="77,44,77,79,72,79,72,44"/>
+</map>

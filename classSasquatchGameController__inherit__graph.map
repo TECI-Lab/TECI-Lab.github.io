@@ -1,0 +1,7 @@
+<map id="SasquatchGameController" name="SasquatchGameController">
+<area shape="rect" id="Node000001" title="Wild game 2: the sasquatch walks toward the squirrel (relaxation, set on the scene)...." alt="" coords="5,152,197,177"/>
+<area shape="rect" id="Node000002" href="$classGameControllerBase.html" title="Base class for every game&#39;s controller (Pinwheel, Paraglider, Stone...). Each frame it compares the g..." alt="" coords="23,79,180,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,118,104,152,99,152,99,118"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="39,5,163,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="104,44,104,79,99,79,99,44"/>
+</map>

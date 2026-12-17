@@ -1,0 +1,5 @@
+<map id="StoneRestartState" name="StoneRestartState">
+<area shape="rect" id="Node000001" title="Stone (Wind game 3) Animator state script for the restart state: makes the inuksuk area&#39;s edge collid..." alt="" coords="24,79,164,104"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,183,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,44,97,79,91,79,91,44"/>
+</map>

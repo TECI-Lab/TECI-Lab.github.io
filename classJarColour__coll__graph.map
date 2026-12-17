@@ -1,0 +1,5 @@
+<map id="JarColour" name="JarColour">
+<area shape="rect" id="Node000001" title="Colour tables for the token jar, set per theme in the TokenJar prefabs: a tint per game and challenge..." alt="" coords="27,79,108,104"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,129,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,44,70,79,65,79,65,44"/>
+</map>

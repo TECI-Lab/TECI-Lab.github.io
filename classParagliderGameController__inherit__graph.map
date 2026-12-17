@@ -1,0 +1,7 @@
+<map id="ParagliderGameController" name="ParagliderGameController">
+<area shape="rect" id="Node000001" title="Wind game 2: the paraglider flies across while the reading is above threshold and lands at the end,..." alt="" coords="5,152,196,177"/>
+<area shape="rect" id="Node000002" href="$classGameControllerBase.html" title="Base class for every game&#39;s controller (Pinwheel, Paraglider, Stone...). Each frame it compares the g..." alt="" coords="22,79,179,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,118,103,152,98,152,98,118"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="39,5,163,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="103,44,103,79,98,79,98,44"/>
+</map>

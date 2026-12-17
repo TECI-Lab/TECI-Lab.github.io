@@ -1,0 +1,5 @@
+<map id="DemoCanvasController" name="DemoCanvasController">
+<area shape="rect" id="Node000001" title="Demo Mode&#39;s small panel in the games (MF_Demo_Panel prefab): only an Add Token button...." alt="" coords="5,79,179,104"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="30,5,154,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,44,95,79,89,79,89,44"/>
+</map>

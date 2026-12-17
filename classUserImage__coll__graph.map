@@ -1,0 +1,5 @@
+<map id="UserImage" name="UserImage">
+<area shape="rect" id="Node000001" title="Shows the current user&#39;s photo in the Image on the same object (games, progress, history,..." alt="" coords="21,79,114,104"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,129,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,44,70,79,65,79,65,44"/>
+</map>

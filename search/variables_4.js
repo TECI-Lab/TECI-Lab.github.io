@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['data_0',['data',['../classGameControllerBase.html#acc8b708ed3fd48c046329de6bff0913a',1,'GameControllerBase']]],
+  ['datacontainer_1',['dataContainer',['../classDataManager.html#ac6b7731ece4d8236747dfdb3c7869c2e',1,'DataManager']]],
+  ['datatype_2',['datatype',['../classExtensionCustomLevel.html#ad0fa4e967ea564da4e0bb9aa881d79e7',1,'ExtensionCustomLevel.dataType'],['../classExtensionHeadsetDisplay.html#a9b1d34e26d39415f1439eca111e11aef',1,'ExtensionHeadsetDisplay.dataType']]],
+  ['datetext_3',['DateText',['../classSessionView.html#a5758b7976f5cc8204f0e224615bf0d82',1,'SessionView']]],
+  ['debugpanelprefab_4',['DebugPanelPrefab',['../classCumulusTools.html#a5715fd84e8c386c84d7fa05d32d1ee20',1,'CumulusTools']]],
+  ['defaultrect_5',['defaultRect',['../classDeviceCameraController.html#a66e2480af7c2b67d2e6270216d246b73',1,'DeviceCameraController']]],
+  ['defaultscale_6',['defaultScale',['../classDeviceCameraController.html#a4a3c9599164894880ac95e93a57bcef4',1,'DeviceCameraController']]],
+  ['defaultuserimage_7',['defaultUserImage',['../classUser.html#aca3b79b6a70da8a2b58f3b543ab1f092',1,'User']]],
+  ['deletecanvasgroup_8',['deleteCanvasGroup',['../classDeleteController.html#afb1cba95c239a59d69dc41c787612c8b',1,'DeleteController']]],
+  ['deleted_5fat_9',['deleted_at',['../classUserData.html#aa14b1f6bacf57f9bb18f51c3693f236f',1,'UserData']]],
+  ['deletedusersgrid_10',['deletedUsersGrid',['../classUserManagementGridController.html#a2d87f2ea05526361425325bc5eb9593d',1,'UserManagementGridController']]],
+  ['demobutton_11',['demoButton',['../classOptions__UI__Manager.html#a14e1d0725aa23e18d5d3af49a87e73dd',1,'Options_UI_Manager']]],
+  ['demodefine_12',['DemoDefine',['../classCumulusTools.html#ade36f8fbc34d89872846a93ba5b134f7',1,'CumulusTools']]],
+  ['demomodeon_13',['demoModeOn',['../classBuildMode.html#ae0d586eddd17b4c5db435bee71bf49a4',1,'BuildMode']]],
+  ['demopanel_14',['demoPanel',['../classOptions__UI__Manager.html#a688276db06006c95fb386dfb5a49eb7c',1,'Options_UI_Manager']]],
+  ['demopanelprefab_15',['DemoPanelPrefab',['../classCumulusTools.html#a8f539aeaee20639e31d7a4a566b7713e',1,'CumulusTools']]],
+  ['demotoggle_16',['demoToggle',['../classOptions__UI__Manager.html#ad823d1e8aed4f9c00206c498d3ef2e2a',1,'Options_UI_Manager']]],
+  ['deviceid_17',['deviceID',['../structDeviceIDMessage.html#a61705b234de8975b6c66efa892aade00',1,'DeviceIDMessage']]],
+  ['deviceidtext_18',['DeviceIDText',['../classDebugCanvasController.html#a6e1969c90f5c94910bc2cabd4bd9e078',1,'DebugCanvasController']]],
+  ['done_19',['done',['../classStoneController.html#a62afb906b740cb183d0ea26ac472ba97',1,'StoneController']]],
+  ['dropposition_20',['dropPosition',['../classStoneEndingState.html#a1be92e01fc1581d03dfa83a288bc3bae',1,'StoneEndingState']]],
+  ['duration_21',['duration',['../classStarMoveState.html#a833bd8b5ca6c1e80bba07c7c0afdd27b',1,'StarMoveState.duration'],['../classStoneEndingState.html#a56713b91bcc9f85cc3d8c1fdcaa16358',1,'StoneEndingState.duration'],['../classStoneMovingState.html#ab1a387001efaaa1d27b76c4587a541ad',1,'StoneMovingState.duration'],['../classStoneStartingState.html#ab8a456944bb09558a6f2193a6d697343',1,'StoneStartingState.duration'],['../classRavenFlyingState.html#a74b660538f0eec8d708b3dd6d14e6450',1,'RavenFlyingState.duration']]]
+];

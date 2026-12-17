@@ -1,0 +1,31 @@
+<map id="StoneGameController" name="StoneGameController">
+<area shape="rect" id="Node000001" title="Wind game 3: build an inuksuk from five stones. While the reading is above threshold the current ston..." alt="" coords="308,496,470,521"/>
+<area shape="rect" id="Node000002" href="$classGameControllerBase.html" title="Base class for every game&#39;s controller (Pinwheel, Paraglider, Stone...). Each frame it compares the g..." alt="" coords="226,421,384,447"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="331,454,377,494,374,498,327,458"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="102,5,226,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="89,29,65,36,43,47,24,62,10,81,8,97,11,121,18,158,42,233,62,293,76,319,94,344,118,369,149,395,186,415,227,425,226,431,184,420,146,400,114,373,90,347,71,322,58,295,37,235,13,159,5,122,3,97,5,79,20,58,40,42,63,31,88,24"/>
+<area shape="rect" id="Node000004" href="$classJarController.html" title="The token jar (TokenJar_{theme} prefab): shows up to five tokens in the game&#39;s colours and the lid wh..." alt="" coords="112,214,215,239"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="90,36,52,54,36,66,23,81,16,102,18,121,29,140,47,158,92,189,137,212,135,216,90,194,43,162,25,143,13,123,10,101,19,79,33,62,49,49,87,31"/>
+<area shape="rect" id="Node000007" href="$classJarColour.html" title="Colour tables for the token jar, set per theme in the TokenJar prefabs: a tint per game and challenge..." alt="" coords="123,80,204,105"/>
+<area shape="poly" id="edge8_Node000007_Node000003" title=" " alt="" coords="166,45,166,80,161,80,161,45"/>
+<area shape="rect" id="Node000010" href="$classThinkGearData.html" title="The latest attention and meditation values for the games to read, plus the headset log (Lumberjack)...." alt="" coords="692,214,812,239"/>
+<area shape="poly" id="edge15_Node000010_Node000003" title=" " alt="" coords="240,19,348,25,473,36,589,53,635,64,670,78,689,90,705,107,729,145,744,183,752,213,747,214,739,185,724,147,701,110,686,94,668,82,634,69,588,58,472,41,348,30,239,25"/>
+<area shape="rect" id="Node000011" href="$classThinkGear.html" title="The NeuroSky headset: connects through the Java plugin (NeuroBridge.java), receives its readings,..." alt="" coords="790,80,879,105"/>
+<area shape="poly" id="edge17_Node000011_Node000003" title=" " alt="" coords="240,17,521,24,666,34,726,42,771,52,798,64,820,78,818,82,796,68,770,57,725,48,666,40,521,29,239,22"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="161,253,156,285,155,323,162,362,170,380,180,396,201,413,227,424,225,429,199,417,176,399,165,382,157,363,150,324,151,285,155,253"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="34,80,83,105"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="59,119,61,139,67,157,81,175,99,190,136,212,133,216,96,194,77,179,63,160,55,140,53,119"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="350,80,409,105"/>
+<area shape="poly" id="edge18_Node000001_Node000006" title=" " alt="" coords="396,115,418,151,432,182,440,229,442,276,438,324,431,369,413,447,396,497,391,495,408,445,426,368,433,323,436,276,434,229,427,183,413,154,392,118"/>
+<area shape="poly" id="edge13_Node000002_Node000006" title=" " alt="" coords="372,119,347,160,330,172,323,176,317,184,303,216,295,249,290,318,296,379,305,421,299,422,291,380,285,318,289,248,298,214,312,181,319,172,327,168,343,157,368,117"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="337,104,299,115,261,132,177,216,173,212,258,127,297,110,336,99"/>
+<area shape="rect" id="Node000008" href="$classGameDefault.html" title="A user&#39;s settings for one game at runtime, plus the preset thresholds and token times for every game...." alt="" coords="494,214,604,239"/>
+<area shape="poly" id="edge11_Node000008_Node000006" title=" " alt="" coords="406,112,461,157,535,212,532,216,458,161,403,116"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="166,119,166,214,161,214,161,119"/>
+<area shape="poly" id="edge9_Node000002_Node000008" title=" " alt="" coords="499,246,408,273,384,278,364,279,347,283,330,296,312,327,305,362,304,395,306,421,301,421,298,395,300,361,307,325,326,293,344,278,363,274,383,272,407,268,497,241"/>
+<area shape="rect" id="Node000009" href="$classGameDefaultData.html" title="A user&#39;s settings for one game: challenge level, MindView&#39;s token time, and whether the tutorial is d..." alt="" coords="518,80,658,105"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="583,120,555,215,550,213,578,118"/>
+<area shape="poly" id="edge12_Node000008_Node000009" title=" " alt="" coords="590,120,584,159,572,190,559,215,554,212,567,188,578,158,584,119"/>
+<area shape="poly" id="edge14_Node000002_Node000010" title=" " alt="" coords="736,252,707,286,666,327,616,367,561,400,529,410,485,418,385,429,384,424,484,412,528,404,559,395,613,363,662,323,703,282,732,249"/>
+<area shape="poly" id="edge16_Node000010_Node000011" title=" " alt="" coords="822,119,761,215,757,212,818,116"/>
+</map>

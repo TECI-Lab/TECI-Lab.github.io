@@ -1,0 +1,10 @@
+<map id="GuideSection" name="GuideSection">
+<area shape="rect" id="Node000001" title="One how&#45;to&#45;play section (Headset, User or Gameplay): a list of chapters, each with a heading and its ..." alt="" coords="19,256,127,281"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,129,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="71,45,75,255,70,256,65,45"/>
+<area shape="rect" id="Node000004" href="$classGuideButton.html" title="A how&#45;to&#45;play button or icon that swaps between an &quot;on&quot; and &quot;off&quot; sprite: the chapter headings in the..." alt="" coords="91,80,193,105"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="91,38,132,78,128,81,87,42"/>
+<area shape="rect" id="Node000003" href="$classGuideChapter.html" title="One chapter of a how&#45;to&#45;play section: the heading in the bottom row and the pages it shows on the tab..." alt="" coords="89,168,200,193"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="128,206,85,257,81,254,124,202"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="145,119,147,167,142,168,140,119"/>
+</map>

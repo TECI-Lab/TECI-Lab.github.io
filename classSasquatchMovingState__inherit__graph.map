@@ -1,0 +1,5 @@
+<map id="SasquatchMovingState" name="SasquatchMovingState">
+<area shape="rect" id="Node000001" title="Animator state behaviour on the sasquatch&#39;s walk (Sasquatch.controller): scales the walk to take Thre..." alt="" coords="9,79,179,104"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,183,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,44,97,79,91,79,91,44"/>
+</map>

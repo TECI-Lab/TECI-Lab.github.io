@@ -1,0 +1,7 @@
+<map id="SquirrelGameController" name="SquirrelGameController">
+<area shape="rect" id="Node000001" title="Wild game 1: keep the fire going to warm the squirrel (relaxation, set on the scene)...." alt="" coords="5,152,180,177"/>
+<area shape="rect" id="Node000002" href="$classGameControllerBase.html" title="Base class for every game&#39;s controller (Pinwheel, Paraglider, Stone...). Each frame it compares the g..." alt="" coords="14,79,171,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,118,95,152,90,152,90,118"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="31,5,155,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="95,44,95,79,90,79,90,44"/>
+</map>

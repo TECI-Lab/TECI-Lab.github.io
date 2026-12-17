@@ -1,6 +1,21 @@
 var searchData=
 [
-  ['loadgame_0',['LoadGame',['../class_load_game.html',1,'']]],
-  ['logtoggle_1',['LogToggle',['../class_log_toggle.html',1,'']]],
-  ['lumberjack_2',['Lumberjack',['../class_lumberjack.html',1,'']]]
+  ['handlechallengefrommindview_0',['HandleChallengeFromMindView',['../classComms.html#a2ab242656b3319ad05300b6f8974bc9f',1,'Comms']]],
+  ['handleimage_1',['handleImage',['../classChallengeLevel.html#a4f57c99bb1f938e1ed9163432c16b707',1,'ChallengeLevel']]],
+  ['handlelevelsfrommindfull_2',['HandleLevelsFromMindFull',['../classComms.html#a1ce81227f00264489e638d35d1533dce',1,'Comms']]],
+  ['handlesense_3',['HandleSense',['../classComms.html#ad55ab5818dddbbef280065484e84171c',1,'Comms']]],
+  ['hascurrentsession_4',['HasCurrentSession',['../classDataManager.html#ad549e0b17f7c57301db65d3b983c7c92',1,'DataManager']]],
+  ['hasdemodefine_5',['HasDemoDefine',['../classCumulusTools.html#ad4e01bd3510e7a98d3258c862a8070e9',1,'CumulusTools']]],
+  ['hasgoodsignal_6',['HasGoodSignal',['../classThinkGear.html#aba4c7c1ea3ddfe2f1d045f4c49987060',1,'ThinkGear']]],
+  ['heading_7',['heading',['../classGuideChapter.html#a56c040357c9116d1398ee15426b32442',1,'GuideChapter']]],
+  ['headingshooked_8',['headingsHooked',['../classGuideSection.html#a40f94395033500e2a9b0412a753250df',1,'GuideSection']]],
+  ['headsetattention_9',['headsetAttention',['../classThinkGear.html#adf41a152d5dc0911164933a1b0e03f80',1,'ThinkGear']]],
+  ['headsetinfotext_10',['HeadsetInfoText',['../classDebugCanvasController.html#ae857b1b4a5f1d2f597c41b072726a0dd',1,'DebugCanvasController']]],
+  ['hide_11',['Hide',['../classDeleteController.html#a59d0e8012aba6381ab4e1956295b15ad',1,'DeleteController']]],
+  ['hidedeleted_12',['HideDeleted',['../classUserManagementGridController.html#a08fc2bde6843448924325e4de9b83641',1,'UserManagementGridController']]],
+  ['history_13',['history',['../classNextScene.html#aacbb38d8df3c0ecb470b52b2b5fb3d62a3cd15f8f2940aff879df34df4e5c2cd1',1,'NextScene']]],
+  ['historypanel_14',['historypanel',['../classSessionHistoryController.html#a912da2e1e141a1563474a7b0ae32326e',1,'SessionHistoryController.historyPanel'],['../classSessionProgress.html#a7eca4c3f2bd620929dce0c33b07da9b6',1,'SessionProgress.historyPanel']]],
+  ['hookheadings_15',['HookHeadings',['../classGuideSection.html#a3bada3ec93e66c4d36d46828aeffdc87',1,'GuideSection']]],
+  ['howtoplay_16',['howtoplay',['../classNextScene.html#aacbb38d8df3c0ecb470b52b2b5fb3d62a295c98fa261413826ba47468a8419d04',1,'NextScene']]],
+  ['howtoplaycontroller_17',['HowToPlayController',['../classHowToPlayController.html',1,'']]]
 ];

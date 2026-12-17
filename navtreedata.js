@@ -24,16 +24,20 @@
 */
 var NAVTREE =
 [
-  [ "TECI Mindfull", "index.html", [
+  [ "TECI MindFull", "index.html", [
+    [ "Overview of the project", "index.html", null ],
     [ "Getting started with MindFull", "md_docs_2getting-started.html", null ],
-    [ "Overview of the project", "md_docs_2overview.html", null ],
     [ "Classes", "annotated.html", [
       [ "Class List", "annotated.html", "annotated_dup" ],
       [ "Class Index", "classes.html", null ],
       [ "Class Hierarchy", "hierarchy.html", "hierarchy" ],
       [ "Class Members", "functions.html", [
-        [ "All", "functions.html", null ],
-        [ "Functions", "functions_func.html", null ]
+        [ "All", "functions.html", "functions_dup" ],
+        [ "Functions", "functions_func.html", "functions_func" ],
+        [ "Variables", "functions_vars.html", "functions_vars" ],
+        [ "Enumerations", "functions_enum.html", null ],
+        [ "Properties", "functions_prop.html", null ],
+        [ "Events", "functions_evnt.html", null ]
       ] ]
     ] ]
   ] ]
@@ -41,9 +45,13 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"annotated.html"
+"annotated.html",
+"classDataManager.html#aeb946b39a6655220d4b5ae931333c61c",
+"classGuideButton.html#a595863f2426c17ace05a06ffa6e9c041",
+"classProgressCircle.html#a1448c7349d7af0b546d5417745085f36",
+"classStarMoveState.html#ac84496eb63d31f5654476913eebeeabe",
+"classVersionIncrementor.html#ae92316fb8e4e31d6659e03a725b75189"
 ];
 
-const SYNCONMSG = 'click to disable panel synchronization';
-const SYNCOFFMSG = 'click to enable panel synchronization';
-const LISTOFALLMEMBERS = 'List of all members';
+var SYNCONMSG = 'click to disable panel synchronisation';
+var SYNCOFFMSG = 'click to enable panel synchronisation';

@@ -1,0 +1,8 @@
+<map id="RavenAnimationEvents" name="RavenAnimationEvents">
+<area shape="rect" id="Node000001" title="Wild game 3: animation event on each raven that puts it back at its start when its idle animation sta..." alt="" coords="5,168,180,193"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="25,5,149,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,44,95,168,90,168,86,45"/>
+<area shape="rect" id="Node000003" href="$classRavenController.html" title="Wild game 3 (and the Sky star tutorial): one raven. Remembers where it started so it can be put back." alt="" coords="109,80,236,105"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="113,38,160,78,157,82,110,42"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="155,117,106,169,102,166,151,114"/>
+</map>

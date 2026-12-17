@@ -1,0 +1,7 @@
+<map id="PinwheelGameController" name="PinwheelGameController">
+<area shape="rect" id="Node000001" title="Wind game 1: the pinwheel spins while the reading is above threshold, and a token is earned for every..." alt="" coords="5,152,189,177"/>
+<area shape="rect" id="Node000002" href="$classGameControllerBase.html" title="Base class for every game&#39;s controller (Pinwheel, Paraglider, Stone...). Each frame it compares the g..." alt="" coords="19,79,176,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,118,100,152,95,152,95,118"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="35,5,159,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="100,44,100,79,95,79,95,44"/>
+</map>

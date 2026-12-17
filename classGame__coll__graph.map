@@ -1,0 +1,5 @@
+<map id="Game" name="Game">
+<area shape="rect" id="Node000001" title="Runtime wrapper around one GameData entry, used by Session to add tokens. Changes go straight into th..." alt="" coords="21,93,82,119"/>
+<area shape="rect" id="Node000002" href="$classGameData.html" title="The saved results of one game at one challenge level within a session: time, tokens,..." alt="" coords="5,5,97,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="54,45,54,93,49,93,49,45"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="GuideButton" name="GuideButton">
+<area shape="rect" id="Node000001" title="A how&#45;to&#45;play button or icon that swaps between an &quot;on&quot; and &quot;off&quot; sprite: the chapter headings in the..." alt="" coords="16,79,119,104"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,129,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,44,70,79,65,79,65,44"/>
+</map>

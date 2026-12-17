@@ -1,0 +1,5 @@
+<map id="GameDefault" name="GameDefault">
+<area shape="rect" id="Node000001" title="A user&#39;s settings for one game at runtime, plus the preset thresholds and token times for every game...." alt="" coords="21,79,130,104"/>
+<area shape="rect" id="Node000002" href="$classGameDefaultData.html" title="A user&#39;s settings for one game: challenge level, MindView&#39;s token time, and whether the tutorial is d..." alt="" coords="5,5,145,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,44,78,79,73,79,73,44"/>
+</map>

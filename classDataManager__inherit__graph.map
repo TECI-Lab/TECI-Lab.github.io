@@ -1,0 +1,5 @@
+<map id="DataManager" name="DataManager">
+<area shape="rect" id="Node000001" title="Owns all saved data: users, sessions, per&#45;game settings, and data.xml on disk. Everything else reads ..." alt="" coords="12,79,123,104"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,129,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,44,70,79,65,79,65,44"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="StoneController" name="StoneController">
+<area shape="rect" id="Node000001" title="One stone in Wind game 3. Tracks whether it has been stacked, switches between the passthrough layer ..." alt="" coords="63,240,186,265"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,129,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,44,124,239,119,240,71,45"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="154,5,213,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="180,45,130,240,125,239,174,44"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="UserManagementGridController" name="UserManagementGridController">
+<area shape="rect" id="Node000001" title="User management: the grid of active users (select one to open the tools panel: camera retake,..." alt="" coords="10,152,239,177"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,129,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="80,43,123,151,118,153,75,45"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="154,5,213,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="176,45,132,153,127,151,171,43"/>
+</map>

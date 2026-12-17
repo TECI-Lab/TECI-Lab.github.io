@@ -1,0 +1,6 @@
+<map id="User" name="User">
+<area shape="rect" id="Node000001" title="A user at runtime: their saved data plus the loaded photo, sessions and per&#45;game settings...." alt="" coords="21,93,73,119"/>
+<area shape="rect" id="Node000002" href="$classUserData.html" title="The saved part of a user in data.xml: IDs, deletion time, per&#45;game settings and every session...." alt="" coords="5,5,88,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="47,45,47,55,48,93,43,93,41,55,42,44"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="49,45,49,93,44,93,44,45"/>
+</map>

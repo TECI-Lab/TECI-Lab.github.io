@@ -1,0 +1,23 @@
+<map id="GameControllerBase" name="GameControllerBase">
+<area shape="rect" id="Node000001" title="Base class for every game&#39;s controller (Pinwheel, Paraglider, Stone...). Each frame it compares the g..." alt="" coords="177,203,335,228"/>
+<area shape="rect" id="Node000003" href="$classBearGameController.html" title="Sky game 2: help the bear reach the salmon (relaxation, set on the scene). On start the raven flies t..." alt="" coords="401,5,556,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="266,189,284,155,309,115,342,74,381,40,404,28,406,33,384,44,346,78,314,118,288,158,271,191"/>
+<area shape="rect" id="Node000004" href="$classFireGameController.html" title="Sky game 1: keep the leaf burning to cook the salmon (relaxation, set on the scene)...." alt="" coords="404,55,553,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="273,190,318,139,348,112,381,89,408,78,410,82,384,94,351,116,322,142,277,193"/>
+<area shape="rect" id="Node000005" href="$classParagliderGameController.html" title="Wind game 2: the paraglider flies across while the reading is above threshold and lands at the end,..." alt="" coords="383,104,574,129"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="285,193,329,165,382,138,416,127,417,132,384,143,332,169,288,197"/>
+<area shape="rect" id="Node000006" href="$classPinwheelGameController.html" title="Wind game 1: the pinwheel spins while the reading is above threshold, and a token is earned for every..." alt="" coords="387,153,571,179"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="326,197,420,176,421,181,328,202"/>
+<area shape="rect" id="Node000007" href="$classRavenGameController.html" title="Wild game 3: fly five ravens to the end, one after another (attention, set on the scene)...." alt="" coords="395,203,562,228"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="348,213,395,213,395,218,348,218"/>
+<area shape="rect" id="Node000008" href="$classSasquatchGameController.html" title="Wild game 2: the sasquatch walks toward the squirrel (relaxation, set on the scene)...." alt="" coords="383,252,575,277"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="328,228,421,249,420,255,326,234"/>
+<area shape="rect" id="Node000009" href="$classSquirrelGameController.html" title="Wild game 1: keep the fire going to warm the squirrel (relaxation, set on the scene)...." alt="" coords="391,301,566,327"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="288,234,332,261,384,288,417,299,416,304,382,292,329,266,285,238"/>
+<area shape="rect" id="Node000010" href="$classStarGameController.html" title="Sky game 3: build the constellation by flying five stars into place, one after another (attention,..." alt="" coords="403,351,554,376"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="277,237,322,288,351,315,384,337,410,348,408,353,381,342,348,319,318,292,273,241"/>
+<area shape="rect" id="Node000011" href="$classStoneGameController.html" title="Wind game 3: build an inuksuk from five stones. While the reading is above threshold the current ston..." alt="" coords="397,400,560,425"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="271,239,288,273,314,313,346,353,384,386,406,398,404,402,381,391,342,357,309,316,284,276,266,242"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,203,129,228"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,213,177,213,177,218,143,218"/>
+</map>

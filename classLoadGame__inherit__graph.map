@@ -1,0 +1,5 @@
+<map id="LoadGame" name="LoadGame">
+<area shape="rect" id="Node000001" title="Runs a game&#39;s intro scene (gameN_wind_intro): opens the game when the intro ends, marks the tutorial ..." alt="" coords="21,79,113,104"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,129,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,44,70,79,65,79,65,44"/>
+</map>

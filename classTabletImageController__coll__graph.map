@@ -1,0 +1,8 @@
+<map id="TabletImageController" name="TabletImageController">
+<area shape="rect" id="Node000001" title="How&#45;to&#45;play: remembers which page group is open so tapping the tablet picture moves to its next page." alt="" coords="5,168,172,193"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="21,5,145,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,44,91,168,86,168,82,45"/>
+<area shape="rect" id="Node000003" href="$classGuideImages.html" title="One group of how&#45;to&#45;play pages: shows page images on the tablet picture, with an extra overlay on som..." alt="" coords="105,80,213,105"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="107,38,149,78,145,81,104,42"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="143,118,101,169,96,166,139,114"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="MoveIdleState" name="MoveIdleState">
+<area shape="rect" id="Node000001" title="Paraglider (Wind game 2) Animator state script: clears any pending &quot;Reset&quot; trigger while in this stat..." alt="" coords="36,79,152,104"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,183,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,44,97,79,91,79,91,44"/>
+</map>

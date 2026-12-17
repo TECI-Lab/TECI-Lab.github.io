@@ -1,0 +1,39 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,425,183,451"/>
+<area shape="rect" id="Node000001" href="$classBaseIdleState.html" title="Paraglider (Wind game 2) Animator state script, on the idle&#45;at&#45;the&#45;start state of Paraglider...." alt="" coords="260,5,372,31"/>
+<area shape="poly" id="edge83_Node000000_Node000001" title=" " alt="" coords="94,411,101,338,121,239,139,185,162,132,192,83,229,40,258,23,261,28,232,44,196,86,167,135,144,187,127,240,106,339,99,412"/>
+<area shape="rect" id="Node000002" href="$classBearMoveState.html" title="Animator state behaviour on the bear&#39;s walk state (Bear.controller). Scales the walk so it takes Thre..." alt="" coords="255,55,377,80"/>
+<area shape="poly" id="edge84_Node000000_Node000002" title=" " alt="" coords="95,411,105,346,128,260,145,213,168,168,195,126,229,89,253,75,256,79,232,93,199,130,172,171,150,216,133,261,111,347,100,412"/>
+<area shape="rect" id="Node000003" href="$classLandingState.html" title="Paraglider (Wind game 2) Animator state script on the landing state: this is where game 2&#39;s token is ..." alt="" coords="263,104,369,129"/>
+<area shape="poly" id="edge85_Node000000_Node000003" title=" " alt="" coords="97,411,110,355,135,281,152,242,173,205,199,169,229,139,244,128,261,122,263,127,247,133,232,143,203,173,178,208,157,245,140,283,115,356,102,412"/>
+<area shape="rect" id="Node000004" href="$classMoveIdleState.html" title="Paraglider (Wind game 2) Animator state script: clears any pending &quot;Reset&quot; trigger while in this stat..." alt="" coords="258,153,374,179"/>
+<area shape="poly" id="edge86_Node000000_Node000004" title=" " alt="" coords="100,411,116,363,142,303,179,241,202,213,229,188,257,173,259,178,232,192,206,216,184,244,147,305,121,365,105,413"/>
+<area shape="rect" id="Node000005" href="$classMovingState.html" title="Paraglider (Wind game 2) Animator state script on the flying state: sets the clip speed so the flight..." alt="" coords="264,203,368,228"/>
+<area shape="poly" id="edge87_Node000000_Node000005" title=" " alt="" coords="103,411,122,373,149,326,185,278,229,237,263,221,265,226,232,242,189,281,154,329,127,375,108,414"/>
+<area shape="rect" id="Node000006" href="$classRavenFlyingState.html" title="Animator state behaviour on a raven&#39;s flight (Raven.controller). Tweens the active raven to &quot;EndPoint..." alt="" coords="247,252,385,277"/>
+<area shape="poly" id="edge88_Node000000_Node000006" title=" " alt="" coords="109,412,157,349,191,315,229,286,253,275,256,280,232,291,195,319,161,353,113,415"/>
+<area shape="rect" id="Node000007" href="$classSasquatchMovingState.html" title="Animator state behaviour on the sasquatch&#39;s walk (Sasquatch.controller): scales the walk to take Thre..." alt="" coords="231,301,401,327"/>
+<area shape="poly" id="edge89_Node000000_Node000007" title=" " alt="" coords="118,414,167,374,229,336,258,324,260,329,232,340,170,379,121,418"/>
+<area shape="rect" id="Node000008" href="$classSquirrelMovingState.html" title="Animator state behaviour on the squirrel&#39;s jump in Wild game 1 (Squirrel.controller,..." alt="" coords="239,351,393,376"/>
+<area shape="poly" id="edge90_Node000000_Node000008" title=" " alt="" coords="139,418,230,385,267,373,269,379,232,390,141,423"/>
+<area shape="rect" id="Node000009" href="$classSquirrelMovingState2.html" title="Animator state behaviour on the squirrel&#39;s walk in Wild game 2 (Squirrel.controller): scales the walk..." alt="" coords="235,400,397,425"/>
+<area shape="poly" id="edge91_Node000000_Node000009" title=" " alt="" coords="197,424,234,419,235,425,197,429"/>
+<area shape="rect" id="Node000010" href="$classSquirrelMovingState3.html" title="Animator state behaviour on the squirrel&#39;s run in Wild game 3 (Squirrel.controller)...." alt="" coords="235,449,397,475"/>
+<area shape="poly" id="edge92_Node000000_Node000010" title=" " alt="" coords="197,446,235,451,234,456,197,452"/>
+<area shape="rect" id="Node000011" href="$classSquirrelSpookedState.html" title="Animator state behaviour on the squirrel&#39;s &quot;spooked&quot; state in Wild game 3 (Squirrel...." alt="" coords="235,499,397,524"/>
+<area shape="poly" id="edge93_Node000000_Node000011" title=" " alt="" coords="143,453,232,483,272,496,270,501,230,489,142,458"/>
+<area shape="rect" id="Node000012" href="$classStarMoveState.html" title="Animator state behaviour on a star&#39;s flight (Star.controller). Tweens the active star from &quot;StartPoin..." alt="" coords="257,548,375,573"/>
+<area shape="poly" id="edge94_Node000000_Node000012" title=" " alt="" coords="122,458,171,496,232,533,264,545,262,550,229,538,168,500,118,462"/>
+<area shape="rect" id="Node000013" href="$classStoneEndingState.html" title="Stone (Wind game 3) Animator state script: moves the carried stone to the drop point (&quot;DropPoint&quot;) ab..." alt="" coords="247,597,385,623"/>
+<area shape="poly" id="edge95_Node000000_Node000013" title=" " alt="" coords="113,460,162,521,195,554,232,582,258,595,256,600,229,587,191,558,158,525,109,463"/>
+<area shape="rect" id="Node000014" href="$classStoneFallingState.html" title="Stone (Wind game 3) Animator state script: the reading dropped mid&#45;carry, so the stone falls back to ..." alt="" coords="249,647,383,672"/>
+<area shape="poly" id="edge96_Node000000_Node000014" title=" " alt="" coords="108,462,127,500,154,546,189,592,232,632,256,644,253,649,229,636,186,596,150,549,122,502,104,464"/>
+<area shape="rect" id="Node000015" href="$classStoneMovingState.html" title="Stone (Wind game 3) Animator state script: carries the current stone to the end point (&quot;EndPoint&quot;) ov..." alt="" coords="245,696,387,721"/>
+<area shape="poly" id="edge97_Node000000_Node000015" title=" " alt="" coords="105,463,121,510,147,569,184,630,207,657,232,681,254,694,251,698,229,685,203,661,180,633,142,571,116,512,100,465"/>
+<area shape="rect" id="Node000016" href="$classStoneRestartState.html" title="Stone (Wind game 3) Animator state script for the restart state: makes the inuksuk area&#39;s edge collid..." alt="" coords="246,745,386,771"/>
+<area shape="poly" id="edge98_Node000000_Node000016" title=" " alt="" coords="102,464,116,519,140,591,157,629,178,666,203,701,232,731,252,743,250,748,229,735,199,704,174,669,153,632,135,593,111,521,97,465"/>
+<area shape="rect" id="Node000017" href="$classStoneStartingState.html" title="Stone (Wind game 3) Animator state script: picks the current stone up from the basket and moves it to..." alt="" coords="244,795,388,820"/>
+<area shape="poly" id="edge99_Node000000_Node000017" title=" " alt="" coords="101,464,111,528,134,613,151,658,173,703,200,744,232,780,251,792,248,797,229,784,196,747,168,705,146,660,129,615,106,529,95,465"/>
+<area shape="rect" id="Node000018" href="$classStoneWaitingState.html" title="Stone (Wind game 3) Animator state script for the waiting state (released, settling on the stack)...." alt="" coords="245,844,387,869"/>
+<area shape="poly" id="edge100_Node000000_Node000018" title=" " alt="" coords="99,464,107,536,127,635,145,687,167,739,196,787,232,829,251,842,248,846,229,833,192,790,163,741,140,689,122,636,102,537,94,465"/>
+</map>

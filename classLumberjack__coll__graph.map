@@ -1,0 +1,7 @@
+<map id="Lumberjack" name="Lumberjack">
+<area shape="rect" id="Node000001" title="Session logging to text files, when &quot;Data logging&quot; is on in Options. Each login (Begin) opens two fil..." alt="" coords="75,108,174,133"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,129,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,42,120,107,116,109,79,44"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="154,5,213,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="172,44,134,109,129,107,167,42"/>
+</map>

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['restoreicon_0',['RestoreIcon',['../class_restore_icon.html',1,'']]]
+  ['options_5fui_5fmanager_0',['Options_UI_Manager',['../classOptions__UI__Manager.html',1,'']]]
 ];

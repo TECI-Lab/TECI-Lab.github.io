@@ -1,0 +1,5 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$classUserData.html" title="The saved part of a user in data.xml: IDs, deletion time, per&#45;game settings and every session...." alt="" coords="5,5,88,31"/>
+<area shape="rect" id="Node000001" href="$classUser.html" title="A user at runtime: their saved data plus the loaded photo, sessions and per&#45;game settings...." alt="" coords="136,5,188,31"/>
+<area shape="poly" id="edge101_Node000000_Node000001" title=" " alt="" coords="101,15,136,15,136,21,101,21"/>
+</map>

@@ -1,0 +1,16 @@
+<map id="HowToPlayController" name="HowToPlayController">
+<area shape="rect" id="Node000001" title="Runs the how&#45;to&#45;play scene. The left menu picks a section (Headset, User or Gameplay); the section&#39;s ..." alt="" coords="5,432,163,457"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="117,5,241,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="115,38,96,47,80,59,69,73,65,92,65,358,71,399,82,431,77,433,66,400,60,358,60,91,64,71,76,55,93,42,112,33"/>
+<area shape="rect" id="Node000004" href="$classGuideButton.html" title="A how&#45;to&#45;play button or icon that swaps between an &quot;on&quot; and &quot;off&quot; sprite: the chapter headings in the..." alt="" coords="127,80,230,105"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="181,45,181,80,176,80,176,45"/>
+<area shape="rect" id="Node000005" href="$classGuideSection.html" title="One how&#45;to&#45;play section (Headset, User or Gameplay): a list of chapters, each with a heading and its ..." alt="" coords="153,256,261,281"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="207,37,227,56,245,79,267,121,277,168,276,233,262,248,245,258,243,254,259,244,271,231,272,168,262,123,240,81,223,60,203,41"/>
+<area shape="rect" id="Node000003" href="$classHowToPlayController_1_1Tab.html" title="One entry in the left menu." alt="" coords="101,344,283,369"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="168,380,100,434,97,430,165,376"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="165,119,151,142,141,169,134,214,135,245,143,280,161,315,182,342,178,345,156,318,137,282,129,245,128,213,136,167,146,140,160,116"/>
+<area shape="rect" id="Node000006" href="$classGuideChapter.html" title="One chapter of a how&#45;to&#45;play section: the heading in the bottom row and the pages it shows on the tab..." alt="" coords="151,168,262,193"/>
+<area shape="poly" id="edge8_Node000006_Node000004" title=" " alt="" coords="189,117,205,167,200,168,184,119"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="205,295,197,344,191,343,200,294"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="209,207,209,255,204,255,204,207"/>
+</map>

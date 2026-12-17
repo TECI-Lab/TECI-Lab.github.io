@@ -1,8 +1,27 @@
 var searchData=
 [
-  ['gamecontrollerbase_0',['GameControllerBase',['../class_game_controller_base.html',1,'']]],
-  ['getting_20started_20with_20mindfull_1',['Getting started with MindFull',['../md_docs_2getting-started.html',1,'']]],
-  ['guidebutton_2',['GuideButton',['../class_guide_button.html',1,'']]],
-  ['guideimages_3',['GuideImages',['../class_guide_images.html',1,'']]],
-  ['guidetoolscontroller_4',['GuideToolsController',['../class_guide_tools_controller.html',1,'']]]
+  ['editscene_0',['EditScene',['../classCumulusTools.html#a4ca83cdc55d987654f11046187d2d004',1,'CumulusTools']]],
+  ['edituserid_1',['EditUserID',['../classToolsController.html#a5d5883813f4e20240c9a69ebe0853d3c',1,'ToolsController']]],
+  ['effectivethresholdtime_2',['EffectiveThresholdTime',['../classGameDefault.html#aa0e5b2af522a1e6e290baa6bb241dd0c',1,'GameDefault']]],
+  ['elapsedtime_3',['elapsedTime',['../classRavenFlyingState.html#ae012c32503df1ed446d5e8c19c9d5ce3',1,'RavenFlyingState']]],
+  ['empty_4',['Empty',['../classRestoreIcon.html#ada609792168d5dacec221ab0a0506025',1,'RestoreIcon']]],
+  ['enablechallengeselect_5',['EnableChallengeSelect',['../classChallengeLevelController.html#a8d8803a62b3f14c2f8c4bcc278568906',1,'ChallengeLevelController']]],
+  ['enablethemegamescenes_6',['EnableThemeGameScenes',['../classCumulusTools.html#a376195b16c63c2aa913780ef2ae1913e',1,'CumulusTools']]],
+  ['end_7',['end',['../classLumberjack.html#a113394be8523c4cd50d85ac7382993d5',1,'Lumberjack.End()'],['../classStarController.html#a2ee9945de5746c7cee42e91f27e21917',1,'StarController.End()'],['../classRavenController.html#a7aa9893fc7acbb5d8843b2d851e46a62',1,'RavenController.End()']]],
+  ['endbasehash_8',['endBaseHash',['../classStarController.html#af9826c91f0cc9fad5c83f8c01a27e4a6',1,'StarController']]],
+  ['enddrag_9',['EndDrag',['../classDeleteController.html#aeb0027c4fd71906aa950790885fac759',1,'DeleteController']]],
+  ['endhash_10',['endhash',['../classFireIntroEvents.html#a77df2c6425e9c3ac3a449151b0deea40',1,'FireIntroEvents.endHash'],['../classRavenController.html#ac21b4e7a9c0e4d2e2a8b58e518e8758b',1,'RavenController.endHash'],['../classStoneController.html#ae517c578827dcbf32de1cbef7a8f3693',1,'StoneController.endHash'],['../classStoneMovingState.html#ae69a02ccce0b72a75d0f3b8e87f65356',1,'StoneMovingState.endHash'],['../classStoneStartingState.html#aebc07737c163119d67b073af4d85930c',1,'StoneStartingState.endHash'],['../classFireIntroController.html#aeed9eb8bb751327e122aeab5ec956393',1,'FireIntroController.endHash'],['../classFireAnimationEvents.html#a9aa8b57f6b9e6be36d3d2ba49ecb7cad',1,'FireAnimationEvents.endHash']]],
+  ['ending_11',['Ending',['../classStoneController.html#a58d863fa53a01dc15042161acee30557a753c34bcdd8eac2abb9042f7a93c2e75',1,'StoneController']]],
+  ['endingposition_12',['endingposition',['../classStarMoveState.html#ac05aa159a2055c98a54727dadb9cb451',1,'StarMoveState.endingPosition'],['../classStoneMovingState.html#a3d2b38bde5d4d4b4088b9c5a3e64ce76',1,'StoneMovingState.endingPosition'],['../classRavenFlyingState.html#a9ffa1f538953c2ae572f8f08613ee3d0',1,'RavenFlyingState.endingPosition']]],
+  ['endmovehash_13',['endMoveHash',['../classStarController.html#a211821ef3f97e5a1ed3cfcc77ddc20ec',1,'StarController']]],
+  ['endposition_14',['endPosition',['../classStarController.html#a798c9416f7f080fd539a8b4ec208be54',1,'StarController']]],
+  ['endravenmove_15',['endravenmove',['../classBearAnimationEvents.html#af4ff8ab23cd65b6783cfa381ff19a47b',1,'BearAnimationEvents.EndRavenMove()'],['../classBearIntroEvents.html#ae956610c51f66260c74587dda81617ff',1,'BearIntroEvents.EndRavenMove()']]],
+  ['endsession_16',['EndSession',['../classUserImage.html#a1b65212841e39d849adf20786a876dcd',1,'UserImage']]],
+  ['esensemessage_17',['ESenseMessage',['../structESenseMessage.html',1,'']]],
+  ['extension_18',['extension',['../classNextScene.html#aacbb38d8df3c0ecb470b52b2b5fb3d62a566bbee0f961ad71b54c3c2fd36db053',1,'NextScene']]],
+  ['extensioncustomlevel_19',['ExtensionCustomLevel',['../classExtensionCustomLevel.html',1,'']]],
+  ['extensiondisplaycontroller_20',['ExtensionDisplayController',['../classExtensionDisplayController.html',1,'']]],
+  ['extensionheadsetdisplay_21',['ExtensionHeadsetDisplay',['../classExtensionHeadsetDisplay.html',1,'']]],
+  ['extensionpanel_22',['extensionPanel',['../classMindView.html#afa928f00f4601a3cfe1da0a1150b331c',1,'MindView']]],
+  ['extensionscene_23',['ExtensionScene',['../classCumulusTools.html#a9c5d83c92220ad0775bfa7ed90c43de0',1,'CumulusTools']]]
 ];
